@@ -5,285 +5,309 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Starting Pokemons Pokedex</title>
+        <link rel="stylesheet" href="css/styles.css">
     </head>
 
     <body>
 
         <header>
+            <svg class="pokeball-icon" viewBox="0 0 100 100" aria-hidden="true">
+                <path d="M 5 50 A 45 45 0 0 1 95 50 Z" fill="#ffffff" stroke="#222831" stroke-width="6"/>
+                <path d="M 5 50 A 45 45 0 0 0 95 50 Z" fill="#ffffff" stroke="#222831" stroke-width="6"/>
+                <line x1="5" y1="50" x2="95" y2="50" stroke="#dc0a2d" stroke-width="10"/>
+                <circle cx="50" cy="50" r="14" fill="#ffffff" stroke="#dc0a2d" stroke-width="5"/>
+                <circle cx="50" cy="50" r="6" fill="#ffffff" stroke="#222831" stroke-width="2"/>
+            </svg>
+
             <h1>Starter Pokemons by Region</h1>
-            <nav>
-                <a href="#kanto">Kanto</a>
-                <a href="#johto">Johto</a>
-                <a href="#hoenn">Hoenn</a>
-                <a href="#sinnoh">Sinnoh </a>
-                <a href="#teselia">Teselia</a>
-                <a href="#kalos">Kalos</a>
-                <a href="#alola">Alola</a>
-                <a href="#galar">Galar</a>
-                <a href="#paldea">Paldea</a>
-            </nav>
-        </header>
+
+            <svg class="pokeball-icon" viewBox="0 0 100 100" aria-hidden="true">
+                <path d="M 5 50 A 45 45 0 0 1 95 50 Z" fill="#ffffff" stroke="#222831" stroke-width="6"/>
+                <path d="M 5 50 A 45 45 0 0 0 95 50 Z" fill="#ffffff" stroke="#222831" stroke-width="6"/>
+                <line x1="5" y1="50" x2="95" y2="50" stroke="#dc0a2d" stroke-width="10"/>
+                <circle cx="50" cy="50" r="14" fill="#ffffff" stroke="#dc0a2d" stroke-width="5"/>
+                <circle cx="50" cy="50" r="6" fill="#ffffff" stroke="#222831" stroke-width="2"/>
+            </svg>
+</header>
 
         <main>
-            <section id="kanto">
-                <h2>Kanto</h2>
-                <article>
-                    <h3>Bulbasaur</h3>
-                    <img src="./../img/starter_pokemons/001.png" alt="Bulbasaur" title="Bulbasaur">
-                    <p>#0001</p>
-                    <ul>
-                        <li>Plant</li>
-                        <li>Poison</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Charmander</h2>
-                    <img src="./../img/starter_pokemons/004.png" alt="Charmander" title="Charmander">
-                    <p>#0004</p>
-                    <ul>
-                        <li>Fire</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Squirtle</h2>
-                    <img src="./../img/starter_pokemons/007.png" alt="Squirtle" title="Squirtle">
-                    <p>#0007</p>
-                    <ul>
-                        <li>Water</li>
-                    </ul>
-                </article>
-            </section>
+            <aside id="regions-menu">
+                <nav>
+                    <a href="#kanto">Kanto</a>
+                    <a href="#johto">Johto</a>
+                    <a href="#hoenn">Hoenn</a>
+                    <a href="#sinnoh">Sinnoh </a>
+                    <a href="#teselia">Teselia</a>
+                    <a href="#kalos">Kalos</a>
+                    <a href="#alola">Alola</a>
+                    <a href="#galar">Galar</a>
+                    <a href="#paldea">Paldea</a>
+                </nav>    
+            </aside>
+            
+            <div id="pokemon-cards-container">
+                <section id="kanto">
+                    <h2>Kanto</h2>
+                    <article>
+                        <h3>Bulbasaur</h3>
+                        <img src="./../img/starter_pokemons/001.png" alt="Bulbasaur" title="Bulbasaur">
+                        <p>#0001</p>
+                        <ul>
+                            <li class="type-plant">Plant</li>
+                            <li class="type-poison">Poison</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Charmander</h3>
+                        <img src="./../img/starter_pokemons/004.png" alt="Charmander" title="Charmander">
+                        <p>#0004</p>
+                        <ul>
+                            <li class="type-fire">Fire</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Squirtle</h3>
+                        <img src="./../img/starter_pokemons/007.png" alt="Squirtle" title="Squirtle">
+                        <p>#0007</p>
+                        <ul>
+                            <li class="type-water">Water</li>
+                        </ul>
+                    </article>
+                </section>
 
-            <section id="johto">
-                <h2>Johto</h2>
-                <article>
-                    <h3>Chikorita</h2>
-                    <img src="./../img/starter_pokemons/152.png" alt="Chikorita" title="Chikorita">
-                    <p>#0152</p>
-                    <ul>
-                        <li>Plant</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Cyndaquil</h2>
-                    <img src="./../img/starter_pokemons/155.png" alt="Cyndaquil" title="Cyndaquil">
-                    <p>#0155</p>
-                    <ul>
-                        <li>Fire</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Totodile</h2>
-                    <img src="./../img/starter_pokemons/158.png" alt="Totodile" title="Totodile">
-                    <p>#0158</p>
-                    <ul>
-                        <li>Water</li>
-                    </ul>
-                </article>
-            </section>
+                <section id="johto">
+                    <h2>Johto</h2>
+                    <article>
+                        <h3>Chikorita</h3>
+                        <img src="./../img/starter_pokemons/152.png" alt="Chikorita" title="Chikorita">
+                        <p>#0152</p>
+                        <ul>
+                            <li class="type-plant">Plant</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Cyndaquil</h3>
+                        <img src="./../img/starter_pokemons/155.png" alt="Cyndaquil" title="Cyndaquil">
+                        <p>#0155</p>
+                        <ul>
+                            <li class="type-fire">Fire</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Totodile</h3>
+                        <img src="./../img/starter_pokemons/158.png" alt="Totodile" title="Totodile">
+                        <p>#0158</p>
+                        <ul>
+                            <li class="type-water">Water</li>
+                        </ul>
+                    </article>
+                </section>
 
-            <section id="hoenn">
-                <h2>Hoenn</h2>
-                <article>
-                    <h3>Treecko</h2>
-                    <img src="./../img/starter_pokemons/252.png" alt="Treecko" title="Treecko">
-                    <p>#0252</p>
-                    <ul>
-                        <li>Plant</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Torchic</h2>
-                    <img src="./../img/starter_pokemons/255.png" alt="Torchic" title="Torchic">
-                    <p>#0255</p>
-                    <ul>
-                        <li>Fire</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Mudkip</h2>
-                    <img src="./../img/starter_pokemons/258.png" alt="Mudkip" title="Mudkip">
-                    <p>#0258</p>
-                    <ul>
-                        <li>Water</li>
-                    </ul>
-                </article>
-            </section>
+                <section id="hoenn">
+                    <h2>Hoenn</h2>
+                    <article>
+                        <h3>Treecko</h3>
+                        <img src="./../img/starter_pokemons/252.png" alt="Treecko" title="Treecko">
+                        <p>#0252</p>
+                        <ul>
+                            <li class="type-plant">Plant</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Torchic</h3 >
+                        <img src="./../img/starter_pokemons/255.png" alt="Torchic" title="Torchic">
+                        <p>#0255</p>
+                        <ul>
+                            <li class="type-fire">Fire</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Mudkip</h3>
+                        <img src="./../img/starter_pokemons/258.png" alt="Mudkip" title="Mudkip">
+                        <p>#0258</p>
+                        <ul>
+                            <li class="type-water">Water</li>
+                        </ul>
+                    </article>
+                </section>
 
-            <section id="sinnoh">
-                <h2>Sinnoh</h2>
-                <article>
-                    <h3>Turtwig</h2>
-                    <img src="./../img/starter_pokemons/387.png" alt="Turtwig" title="Turtwig">
-                    <p>#0387</p>
-                    <ul>
-                        <li>Plant</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Chimchar</h2>
-                    <img src="./../img/starter_pokemons/390.png" alt="Chimchar" title="Chimchar">
-                    <p>#0390</p>
-                    <ul>
-                        <li>Fire</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Piplup</h2>
-                    <img src="./../img/starter_pokemons/393.png" alt="Piplup" title="Piplup">
-                    <p>#0393</p>
-                    <ul>
-                        <li>Water</li>
-                    </ul>
-                </article>
-            </section>
+                <section id="sinnoh">
+                    <h2>Sinnoh</h2>
+                    <article>
+                        <h3>Turtwig</h3>
+                        <img src="./../img/starter_pokemons/387.png" alt="Turtwig" title="Turtwig">
+                        <p>#0387</p>
+                        <ul>
+                            <li class="type-plant">Plant</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Chimchar</h3>
+                        <img src="./../img/starter_pokemons/390.png" alt="Chimchar" title="Chimchar">
+                        <p>#0390</p>
+                        <ul>
+                            <li class="type-fire">Fire</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Piplup</h3>
+                        <img src="./../img/starter_pokemons/393.png" alt="Piplup" title="Piplup">
+                        <p>#0393</p>
+                        <ul>
+                            <li class="type-water">Water</li>
+                        </ul>
+                    </article>
+                </section>
 
-            <section id="teselia">
-                <h2>Teselia</h2>
-                <article>
-                    <h3>Snivy</h2>
-                    <img src="./../img/starter_pokemons/495.png" alt="Snivy" title="Snivy">
-                    <p>#0495</p>
-                    <ul>
-                        <li>Plant</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Tepig</h2>
-                    <img src="./../img/starter_pokemons/498.png" alt="Tepig" title="Tepig">
-                    <p>#0498</p>
-                    <ul>
-                        <li>Fire</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Oshawott</h2>
-                    <img src="./../img/starter_pokemons/501.png" alt="Oshawott" title="Oshawott">
-                    <p>#0501</p>
-                    <ul>
-                        <li>Water</li>
-                    </ul>
-                </article>
-            </section>
+                <section id="teselia">
+                    <h2>Teselia</h2>
+                    <article>
+                        <h3>Snivy</h3>
+                        <img src="./../img/starter_pokemons/495.png" alt="Snivy" title="Snivy">
+                        <p>#0495</p>
+                        <ul>
+                            <li class="type-plant">Plant</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Tepig</h3>
+                        <img src="./../img/starter_pokemons/498.png" alt="Tepig" title="Tepig">
+                        <p>#0498</p>
+                        <ul>
+                            <li class="type-fire">Fire</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Oshawott</h3>
+                        <img src="./../img/starter_pokemons/501.png" alt="Oshawott" title="Oshawott">
+                        <p>#0501</p>
+                        <ul>
+                            <li class="type-water">Water</li>
+                        </ul>
+                    </article>
+                </section>
 
-            <section id="kalos">
-                <h2>Kalos</h2>
-                <article>
-                    <h3>Chespin</h2>
-                    <img src="./../img/starter_pokemons/650.png" alt="Chespin" title="Chespin">
-                    <p>#0650</p>
-                    <ul>
-                        <li>Plant</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Fennekin</h2>
-                    <img src="./../img/starter_pokemons/653.png" alt="Fennekin" title="Fennekin">
-                    <p>#0653</p>
-                    <ul>
-                        <li>Fire</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Froakie</h2>
-                    <img src="./../img/starter_pokemons/656.png" alt="Froakie" title="Froakie">
-                    <p>#0656</p>
-                    <ul>
-                        <li>Water</li>
-                    </ul>
-                </article>
-            </section>
+                <section id="kalos">
+                    <h2>Kalos</h2>
+                    <article>
+                        <h3>Chespin</h3>
+                        <img src="./../img/starter_pokemons/650.png" alt="Chespin" title="Chespin">
+                        <p>#0650</p>
+                        <ul>
+                            <li class="type-plant">Plant</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Fennekin</h3>
+                        <img src="./../img/starter_pokemons/653.png" alt="Fennekin" title="Fennekin">
+                        <p>#0653</p>
+                        <ul>
+                            <li class="type-fire">Fire</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Froakie</h3>
+                        <img src="./../img/starter_pokemons/656.png" alt="Froakie" title="Froakie">
+                        <p>#0656</p>
+                        <ul>
+                            <li class="type-water">Water</li>
+                        </ul>
+                    </article>
+                </section>
 
-            <section id="alola">
-                <h2>Alola</h2>
-                <article>
-                    <h3>Rowlet</h2>
-                    <img src="./../img/starter_pokemons/722.png" alt="Rowlet" title="Rowlet">
-                    <p>#0722</p>
-                    <ul>
-                        <li>Plant</li>
-                        <li>Flying</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Litten</h2>
-                    <img src="./../img/starter_pokemons/725.png" alt="Litten" title="Litten">
-                    <p>#0725</p>
-                    <ul>
-                        <li>Fire</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Popplio</h2>
-                    <img src="./../img/starter_pokemons/728.png" alt="Popplio" title="Popplio">
-                    <p>#0728</p>
-                    <ul>
-                        <li>Water</li>
-                    </ul>
-                </article>
-            </section>
+                <section id="alola">
+                    <h2>Alola</h2>
+                    <article>
+                        <h3>Rowlet</h3>
+                        <img src="./../img/starter_pokemons/722.png" alt="Rowlet" title="Rowlet">
+                        <p>#0722</p>
+                        <ul>
+                            <li class="type-plant">Plant</li>
+                            <li class="type-flying">Flying</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Litten</h3>
+                        <img src="./../img/starter_pokemons/725.png" alt="Litten" title="Litten">
+                        <p>#0725</p>
+                        <ul>
+                            <li class="type-fire">Fire</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Popplio</h3>
+                        <img src="./../img/starter_pokemons/728.png" alt="Popplio" title="Popplio">
+                        <p>#0728</p>
+                        <ul>
+                            <li class="type-water">Water</li>
+                        </ul>
+                    </article>
+                </section>
 
-            <section id="galar">
-                <h2>Galar</h2>
-                <article>
-                    <h3>Grookey</h2>
-                    <img src="./../img/starter_pokemons/810.png" alt="Grookey" title="Grookey">
-                    <p>#0810</p>
-                    <ul>
-                        <li>Plant</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Scorbunny</h2>
-                    <img src="./../img/starter_pokemons/813.png" alt="Scorbunny" title="Scorbunny">
-                    <p>#0813</p>
-                    <ul>
-                        <li>Fire</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Sobble</h2>
-                    <img src="./../img/starter_pokemons/816.png" alt="Sobble" title="Sobble">
-                    <p>#0816</p>
-                    <ul>
-                        <li>Water</li>
-                    </ul>
-                </article>
-            </section>
+                <section id="galar">
+                    <h2>Galar</h2>
+                    <article>
+                        <h3>Grookey</h3>
+                        <img src="./../img/starter_pokemons/810.png" alt="Grookey" title="Grookey">
+                        <p>#0810</p>
+                        <ul>
+                            <li class="type-plant">Plant</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Scorbunny</h3>
+                        <img src="./../img/starter_pokemons/813.png" alt="Scorbunny" title="Scorbunny">
+                        <p>#0813</p>
+                        <ul>
+                            <li class="type-fire">Fire</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Sobble</h3>
+                        <img src="./../img/starter_pokemons/816.png" alt="Sobble" title="Sobble">
+                        <p>#0816</p>
+                        <ul>
+                            <li class="type-water">Water</li>
+                        </ul>
+                    </article>
+                </section>
 
-            <section id="paldea">
-                <h2>Paldea</h2>
-                <article>
-                    <h3>Sprigatito</h2>
-                    <img src="./../img/starter_pokemons/906.png" alt="Sprigatito" title="Sprigatito">
-                    <p>#0906</p>
-                    <ul>
-                        <li>Plant</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Fuecoco</h2>
-                    <img src="./../img/starter_pokemons/909.png" alt="Fuecoco" title="Fuecoco">
-                    <p>#0909</p>
-                    <ul>
-                        <li>Fire</li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>Quaxly</h2>
-                    <img src="./../img/starter_pokemons/912.png" alt="Quaxly" title="Quaxly">
-                    <p>#0912</p>
-                    <ul>
-                        <li>Water</li>
-                    </ul>
-                </article>
-            </section>
+                <section id="paldea">
+                    <h2>Paldea</h2>
+                    <article>
+                        <h3>Sprigatito</h3>
+                        <img src="./../img/starter_pokemons/906.png" alt="Sprigatito" title="Sprigatito">
+                        <p>#0906</p>
+                        <ul>
+                            <li class="type-plant">Plant</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Fuecoco</h3>
+                        <img src="./../img/starter_pokemons/909.png" alt="Fuecoco" title="Fuecoco">
+                        <p>#0909</p>
+                        <ul>
+                            <li class="type-fire">Fire</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Quaxly</h3>
+                        <img src="./../img/starter_pokemons/912.png" alt="Quaxly" title="Quaxly">
+                        <p>#0912</p>
+                        <ul>
+                            <li class="type-water">Water</li>
+                        </ul>
+                    </article>
+                </section>    
+            </div>
+            
             
         </main>
 
         <footer>
-            <p></p>
-            
+            <p>&copy; 2026 Starter Pokemons Pokedex - CSS Grid Project</p>
+            <a href="#">Back to top ↑</a>
+            <p class="disclaimer">Pokémon and Pokémon character names are trademarks of Nintendo.</p>
         </footer>
 
     </body>
